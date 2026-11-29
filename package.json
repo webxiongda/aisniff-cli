@@ -1,0 +1,10 @@
+{
+  "name": "aisniff",
+  "version": "0.1.0",
+  "description": "Scan source code for AI-generated leftovers: TODOs, empty catches, debug logs, loose types.",
+  "bin": { "aisniff": "./src/cli.js" },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "keywords": ["code-review", "ai", "cli", "lint", "quality"]
+}
